@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AGAMIKHEL (OPC) Pvt. Ltd. — Expert Coaching, Personalized Training</title>
+  <meta name="description" content="Sports trainers for schools, colleges, offices (fixed time period) and personal trainers for you or your children — at home or at our academy in Begusarai, Bihar." />
+  <meta name="theme-color" content="#0f9d58" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Open Graph for social shares -->
+  <meta property="og:title" content="AGAMIKHEL — Expert Coaching, Personalized Training" />
+  <meta property="og:description" content="Hire certified sports trainers for institutions and individuals. Home coaching or academy sessions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?q=80&w=1600&auto=format&fit=crop" />
+
+  <!-- Favicon (optional placeholder) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Ccircle cx='128' cy='128' r='120' fill='%230f9d58'/%3E%3Cpath d='M128 44c46 0 84 38 84 84s-38 84-84 84-84-38-84-84 38-84 84-84zm0 28a56 56 0 100 112 56 56 0 000-112z' fill='%23ffeb3b'/%3E%3C/svg%3E" />
+
+  <!-- Basic Styles (Green/Yellow/White palette) -->
+  <style>
+    :root{
+      --green:#0f9d58; /* primary */
+      --green-600:#0b7b45;
+      --yellow:#ffeb3b; /* accent */
+      --dark:#0c1b13;
+      --muted:#64748b;
+      --bg:#f6fff9;
+      --card:#ffffff;
+      --ring: rgba(15,157,88,0.25);
+      --shadow: 0 10px 30px rgba(15,157,88,0.12), 0 2px 6px rgba(0,0,0,0.06);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;background:var(--bg);color:#0b1210}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    .container{max-width:1200px;margin-inline:auto;padding:0 20px}
+    .btn{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:999px;padding:14px 22px;font-weight:700;cursor:pointer;transition:.2s;box-shadow:var(--shadow)}
+    .btn-primary{background:var(--green);color:#fff}
+    .btn-primary:hover{background:var(--green-600);transform:translateY(-1px)}
+    .btn-outline{background:#fff;color:var(--green);border:2px solid var(--green)}
+    .btn-outline:hover{background:var(--green);color:#fff}
+    .chip{display:inline-block;padding:6px 12px;border-radius:999px;background:#e8f7ef;color:var(--green);font-weight:700;font-size:12px;letter-spacing:.02em}
+
+    /* Navbar */
+    header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter: saturate(180%) blur(10px);border-bottom:1px solid #e6f3ea}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:40px;height:40px;border-radius:12px;background:radial-gradient(circle at 30% 30%, var(--yellow), #fff 40%), linear-gradient(135deg, var(--green), #16c172);display:grid;place-items:center;box-shadow:var(--shadow)}
+    .brand h1{font-size:18px;margin:0;line-height:1.1}
+    .brand small{display:block;color:var(--muted);font-weight:600}
+    .nav-links{display:flex;gap:20px;align-items:center}
+    .nav-links a{font-weight:600;color:#0b1210;opacity:.9}
+    .nav-links a:hover{opacity:1}
+    .mobile-toggle{display:none;background:#fff;border:1px solid #dfe9e3;border-radius:10px;padding:8px}
+
+    /* Hero */
+    .hero{position:relative;isolation:isolate}
+    .hero::before{content:"";position:absolute;inset:-40px -0 0 -0;background:conic-gradient(from 180deg at 50% 50%, rgba(15,157,88,.12), rgba(255,235,59,.12), transparent 60%);z-index:-1}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:56px 0}
+    .hero-card{background:var(--card);border:1px solid #e6f3ea;border-radius:24px;padding:28px;box-shadow:var(--shadow)}
+    .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .kpi{background:#ffffff;border:1px solid #e8f1ec;border-radius:16px;padding:16px;text-align:center}
+    .kpi b{font-size:22px;display:block}
+    .hero h2{font-size:42px;line-height:1.1;margin:10px 0 14px}
+    .hero p{color:#334155;font-size:16px}
+
+    /* Sections */
+    section{padding:64px 0}
+    .section-title{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:24px}
+    .section-title h3{font-size:28px;margin:0}
+    .grid{display:grid;gap:20px}
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .grid-2{grid-template-columns:repeat(2,1fr)}
+    .card{background:var(--card);border:1px solid #e6f3ea;border-radius:18px;padding:20px;box-shadow:var(--shadow)}
+    .card h4{margin:0 0 8px}
+    .muted{color:var(--muted)}
+
+    /* Feature list */
+    .list{display:grid;gap:10px}
+    .list li{list-style:none;display:flex;gap:10px;align-items:flex-start}
+    .icon{width:22px;height:22px;flex:0 0 22px;display:inline-grid;place-items:center;border-radius:6px;background:#e8f7ef}
+
+    /* Forms */
+    form{display:grid;gap:12px}
+    input, select, textarea{width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid #dbe7e0;background:#fff;font:inherit}
+    input:focus, select:focus, textarea:focus{outline:none;box-shadow:0 0 0 4px var(--ring);border-color:var(--green)}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .note{font-size:12px;color:#475569}
+    .success{display:none;padding:12px;border-radius:12px;background:#e8f7ef;color:var(--green);font-weight:700}
+
+    /* Footer */
+    footer{background:#0a281c;color:#e7fff2;margin-top:32px}
+    .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px;padding:40px 0}
+    .footer-grid a{color:#e7fff2;opacity:.9}
+    .footer-grid a:hover{opacity:1;text-decoration:underline}
+    .copyright{border-top:1px solid rgba(255,255,255,.12);padding:16px 0;color:#c8f7de}
+
+    /* Badges */
+    .badges{display:flex;flex-wrap:wrap;gap:10px}
+    .badge{background:#fff;border:1px solid #e6f3ea;color:#0b1210;border-radius:999px;padding:8px 12px;font-weight:700}
+
+    /* Responsive */
+    @media (max-width: 960px){
+      .hero-grid{grid-template-columns:1fr}
+      .grid-3{grid-template-columns:1fr 1fr}
+      .grid-2{grid-template-columns:1fr}
+      .nav-links{display:none}
+      .mobile-toggle{display:inline-flex}
+      .footer-grid{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width: 600px){
+      .kpis{grid-template-columns:1fr 1fr}
+      .section-title h3{font-size:24px}
+    }
+  </style>
+
+  <!-- JSON-LD (Local Business) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsActivityLocation",
+    "name": "AGAMIKHEL (OPC) Pvt. Ltd.",
+    "description": "Sports trainers for institutions and personal coaching at home or at our academy.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Begusarai",
+      "addressRegion": "Bihar",
+      "addressCountry": "IN"
+    },
+    "email": "mailto:akanchak94@gmail.com",
+    "telephone": "+91 95701 29196",
+    "areaServed": "India",
+    "url": "https://example.com",
+    "sameAs": []
+  }
+  </script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="12" r="10" fill="#0f9d58"/>
+            <path d="M12 4a8 8 0 110 16 8 8 0 010-16zm0 3a5 5 0 100 10 5 5 0 000-10z" fill="#ffeb3b"/>
+          </svg>
+        </div>
+        <div>
+          <h1>AGAMIKHEL <span style="font-weight:500">(OPC) Pvt. Ltd.</span></h1>
+          <small>Expert Coaching, Personalized Training</small>
+        </div>
+      </div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#join">Who Can Join</a>
+        <a href="#contact">Contact</a>
+        <a href="#book" class="btn btn-primary" style="padding:10px 16px">Book a Trainer</a>
+      </nav>
+      <button class="mobile-toggle" id="navToggle" aria-label="Toggle Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 7h16M4 12h16M4 17h16" stroke="#0b1210" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="chip">Trainers for Schools • Colleges • Offices • Home • Academy</span>
+        <h2>Bring Pro‑Level <span style="color:var(--green)">Sports Training</span> to Your Campus or Home.</h2>
+        <p>Certified coaches for football, cricket, basketball, athletics, badminton, kabaddi, yoga and more. Fixed‑period contracts for institutions, and flexible personal coaching for individuals & children.</p>
+        <div style="display:flex;gap:12px;margin-top:16px">
+          <a href="#book" class="btn btn-primary">Book a Trainer</a>
+          <a href="#services" class="btn btn-outline">Explore Services</a>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><b>All Ages</b><span class="muted">Kids to Adults</span></div>
+          <div class="kpi"><b>At Home</b><span class="muted">or Our Academy</span></div>
+          <div class="kpi"><b>Begusarai</b><span class="muted">Bihar, India</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="“Exercise_ Your Body’s Best Friends”.jpeg" style="border-radius:16px;margin-bottom:16px">
+        <div class="badges">
+          <span class="badge">Former Pros & Certified Coaches</span>
+          <span class="badge">Safe & Supportive Environment</span>
+          <span class="badge">Flexible Schedules</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-title">
+        <h3>About AGAMIKHEL</h3>
+        <span class="chip">Since 2025</span>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h4>Our Mission</h4>
+          <p class="muted">To make quality sports coaching accessible to everyone—institutions and individuals—by providing expert trainers, structured programs, and a fun, growth‑oriented environment.</p>
+          <ul class="list" style="margin-top:10px">
+            <li><span class="icon">✅</span>Expert coaching from former pros</li>
+            <li><span class="icon">✅</span>Balanced training in top facilities</li>
+            <li><span class="icon">✅</span>Teamwork, discipline, and sportsmanship</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>What We Offer</h4>
+          <p class="muted">Tailored coaching modules for different age groups and skill levels. Choose between at‑home sessions, your campus/office, or our academy.</p>
+          <div class="badges" style="margin-top:8px">
+            <span class="badge">All Skill Levels Welcome</span>
+            <span class="badge">Structured Curriculum</span>
+            <span class="badge">Progress Tracking</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <div class="section-title">
+        <h3>Services</h3>
+        <a href="#book" class="btn btn-primary">Start Now</a>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="card">
+          <h4>Institutional Training</h4>
+          <p class="muted">Certified trainers for schools, colleges, and corporate offices for fixed time periods (monthly/semester/annual). Includes program design, equipment guidance, and event prep.</p>
+          <ul class="list">
+            <li><span class="icon">🏫</span>PE periods & after‑school clubs</li>
+            <li><span class="icon">🏆</span>Inter‑school competition coaching</li>
+            <li><span class="icon">📅</span>Custom schedules & contracts</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Personal Training (Home)</h4>
+          <p class="muted">One‑to‑one or small‑group sessions at your home. Ideal for children, beginners, or focused skill development.</p>
+          <ul class="list">
+            <li><span class="icon">👨‍👩‍👧‍👦</span>Kids & adults</li>
+            <li><span class="icon">🕒</span>Flexible slots (morn/even)</li>
+            <li><span class="icon">📈</span>Personalized plan & tracking</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Academy Training</h4>
+          <p class="muted">Join our academy batches in Begusarai with age‑appropriate groups and weekly progress checks.</p>
+          <ul class="list">
+            <li><span class="icon">⚽</span>Football • Cricket • Basketball</li>
+            <li><span class="icon">🏸</span>Badminton • Athletics • Kabaddi</li>
+            <li><span class="icon">🧘</span>Yoga • Fitness • Conditioning</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why">
+    <div class="container">
+      <div class="section-title">
+        <h3>Why Choose Us</h3>
+        <span class="chip">Trusted by Families & Institutions</span>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <h4>Certified & Experienced</h4>
+          <p class="muted">Trainers with proven track records, focusing on safety, fundamentals, and performance.</p>
+        </div>
+        <div class="card">
+          <h4>Flexible Locations</h4>
+          <p class="muted">We come to you—home, campus, or office—or you join us at our academy.</p>
+        </div>
+        <div class="card">
+          <h4>All Ages, All Levels</h4>
+          <p class="muted">From first‑timers to aspiring athletes—everyone finds a fit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who Can Join -->
+  <section id="join">
+    <div class="container">
+      <div class="section-title">
+        <h3>Who Can Join?</h3>
+        <span class="chip">All Skill Levels Welcome</span>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <h4>Children (5–12)</h4>
+          <p class="muted">Fundamentals, fun games, motor skills, teamwork.</p>
+        </div>
+        <div class="card">
+          <h4>Teens (13–18)</h4>
+          <p class="muted">Skill building, fitness, competition prep, discipline.</p>
+        </div>
+        <div class="card">
+          <h4>Adults & Corporate</h4>
+          <p class="muted">Health, fitness, stress‑relief, and team bonding.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Forms -->
+  <section id="book">
+    <div class="container">
+      <div class="section-title">
+        <h3>Book a Trainer</h3>
+        <span class="chip">Response within 24 hours</span>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h4>Institutional Enquiry</h4>
+          <form id="formInstitution">
+            <div class="form-row">
+              <input name="org" placeholder="School/College/Office Name *" required />
+              <input name="person" placeholder="Contact Person *" required />
+            </div>
+            <div class="form-row">
+              <input name="email" type="email" placeholder="Work Email *" required />
+              <input name="phone" type="tel" placeholder="Phone *" required />
+            </div>
+            <div class="form-row">
+              <select name="sport" required>
+                <option value="" disabled selected>Select Sport *</noption>
+                <option>Football</option>
+                <option>Cricket</option>
+                <option>Basketball</option>
+                <option>Athletics</option>
+                <option>Badminton</option>
+                <option>Kabaddi</option>
+                <option>Yoga/Fitness</option>
+              </select>
+              <select name="duration" required>
+                <option value="" disabled selected>Contract Duration *</option>
+                <option>1 Month</option>
+                <option>3 Months</option>
+                <option>6 Months</option>
+                <option>Academic Year</option>
+              </select>
+            </div>
+            <textarea name="notes" rows="4" placeholder="Notes (timings, batch size, start date)"></textarea>
+            <button class="btn btn-primary" type="submit">Submit Enquiry</button>
+            <div class="success" id="okInstitution">✅ Thank you! We will contact you shortly.</div>
+            <p class="note">Or email: <a href="mailto:ashisharra1378@gmail.com">ashisharra1378@gmail.com</a> • Call/WhatsApp: <a href="tel:+919572211204">+91 9572211204</a></p>
+          </form>
+        </div>
+        <div class="card">
+          <h4>Personal/Child Training</h4>
+          <form id="formPersonal">
+            <div class="form-row">
+              <input name="name" placeholder="Your Name *" required />
+              <input name="phone" type="tel" placeholder="Phone *" required />
+            </div>
+            <div class="form-row">
+              <input name="email" type="email" placeholder="Email" />
+              <select name="location" required>
+                <option value="" disabled selected>Session Location *</option>
+                <option>At Home</option>
+                <option>AGAMIKHEL Academy</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <select name="sport" required>
+                <option value="" disabled selected>Select Sport *</option>
+                <option>Football</option>
+                <option>Cricket</option>
+                <option>Basketball</option>
+                <option>Athletics</option>
+                <option>Badminton</option>
+                <option>Kabaddi</option>
+                <option>Yoga/Fitness</option>
+              </select>
+              <select name="plan" required>
+                <option value="" disabled selected>Plan *</option>
+                <option>Trial (1 session)</option>
+                <option>Starter (8 sessions)</option>
+                <option>Standard (12 sessions)</option>
+                <option>Intense (20 sessions)</option>
+              </select>
+            </div>
+            <textarea name="address" rows="3" placeholder="Address (for home sessions)"></textarea>
+            <button class="btn btn-primary" type="submit">Request Coach</button>
+            <div class="success" id="okPersonal">✅ Request received! Our team will reach out soon.</div>
+            <p class="note">Prefer WhatsApp? <a href="https://wa.me/919572211204" target="_blank" rel="noopener">Chat with us</a></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Map -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h3>Contact</h3>
+        <span class="chip">Begusarai, Bihar</span>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h4>Get in Touch</h4>
+          <p class="muted">Email: <a href="mailto:akanchak94@gmail.com">akanchak94@gmail.com</a><br>
+            Phone/WhatsApp: <a href="tel:+919570129196">+91 95701 29196</a></p>
+          <p class="muted">Timings: Mon–Sun, 6:00 AM – 9:00 PM</p>
+          <p class="muted">Follow us (optional): <a href="#">Instagram</a> • <a href="#">Facebook</a></p>
+        </div>
+        <div class="card">
+          <h4>Locate Our Academy</h4>
+          <div style="overflow:hidden;border-radius:12px">
+            <iframe title="AGAMIKHEL Academy Map" src="https://www.google.com/maps?q=Begusarai%2C%20Bihar&output=embed" width="100%" height="260" style="border:0" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h4 style="margin:0 0 8px">AGAMIKHEL (OPC) Pvt. Ltd.</h4>
+        <p style="margin:0;color:#c8f7de">Expert Coaching, Personalized Training — Trainers for institutions and individuals. Home coaching or at our academy.</p>
+      </div>
+      <div>
+        <h4 style="margin:0 0 8px">Quick Links</h4>
+        <div style="display:grid;gap:6px">
+          <a href="#services">Services</a>
+          <a href="#book">Book a Trainer</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4 style="margin:0 0 8px">Contact</h4>
+        <div style="display:grid;gap:6px">
+          <a href="mailto:akanchak94@gmail.com">akanchak94@gmail.com</a>
+          <a href="tel:+919570129196">+91 95701 29196</a>
+          <span>Begusarai, Bihar</span>
+        </div>
+      </div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> AGAMIKHEL (OPC) Pvt. Ltd. All rights reserved.</div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle?.addEventListener('click', ()=>{
+      const visible = getComputedStyle(navLinks).display !== 'none';
+      navLinks.style.display = visible ? 'none' : 'flex';
+    });
+
+    // Fake-submit handlers (send to email or WhatsApp in real backend)
+    function mockSubmit(form, okBox){
+      form.addEventListener('submit', (e)=>{
+        e.preventDefault();
+        okBox.style.display = 'block';
+        form.reset();
+        setTimeout(()=> okBox.style.display = 'none', 4000);
+      });
+    }
+    mockSubmit(document.getElementById('formInstitution'), document.getElementById('okInstitution'));
+    mockSubmit(document.getElementById('formPersonal'), document.getElementById('okPersonal'));
+
+    // Dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
